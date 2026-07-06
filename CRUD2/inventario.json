@@ -1,0 +1,9 @@
+{
+  "productos": [
+    {
+      "nombre": "pan",
+      "precio": 12,
+      "stock": 60
+    }
+  ]
+}
